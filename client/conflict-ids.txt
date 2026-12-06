@@ -4,3 +4,5 @@
 pz3d # pz3d (local copy, e.g. Zomboid\Workshop\pz3d-standalone): conflicts with Project Viewpoint
 3810103905 # pz3dfix [Deprecated]: patches pz3d
 3813889000 # PZ3D Marking Beams: built into Project Viewpoint / PZ3D Minimap (3810179295); both draw the same beams
+3816856700 # PoolPit (Yeah it's water bitch): its Java takes the game thread down to 2-5 FPS; off the server since 2026-12-06
+PoolPit # PoolPit (local copy): same as 3816856700
